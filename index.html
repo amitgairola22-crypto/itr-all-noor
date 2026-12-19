@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITR AL NOOR — Premium Attars, Oud & Perfume Oils</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FDFBF7;
+            color: #1A1A1A;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-serif-luxury {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .bg-cream { background-color: #FDFBF7; }
+        .bg-warm-beige { background-color: #F4F0EA; }
+        .bg-gold { background-color: #C5A059; }
+        .text-gold { color: #C5A059; }
+        .text-gold-dark { color: #9A7B38; }
+        .border-gold { border-color: #C5A059; }
+        .border-gold-light { border-color: #E6D5B8; }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 4px;
+        }
+
+        /* Subtle gold glow effect */
+        .gold-glow {
+            box-shadow: 0 10px 30px -10px rgba(197, 160, 89, 0.25);
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #DFBF7A 0%, #C5A059 50%, #9A7B38 100%);
+        }
+
+        .dark-gold-gradient {
+            background: linear-gradient(135deg, #2A2A2A 0%, #1A1A1A 100%);
+        }
+
+        /* Luxury card hover transition */
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px -15px rgba(197, 160, 89, 0.2);
+        }
+
+        /* Shine animation */
+        @keyframes shine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        .animate-shine {
+            animation: shine 2.5s infinite;
+        }
+    </style>
+</head>
+<body class="bg-[#FDFBF7] text-[#1A1A1A] antialiased selection:bg-[#C5A059] selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-[#111111] text-[#E6D5B8] text-xs sm:text-sm py-2.5 px-4 text-center tracking-widest font-medium relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent animate-shine pointer-events-none"></div>
+        <span>✨ 100% Pure Alcohol-Free Attars & Oud • Retail & Wholesale Orders Available • Direct from Jammu 📍</span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header id="navbar" class="sticky top-0 z-40 bg-[#FDFBF7]/90 backdrop-blur-md border-b border-[#E6D5B8]/40 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="lg:hidden text-[#1A1A1A] hover:text-[#C5A059] focus:outline-none p-2">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+
+            <!-- Brand Logo -->
+            <a href="#" class="flex flex-col items-center lg:items-start">
+                <span class="font-serif-luxury text-2xl sm:text-3xl font-bold tracking-[0.2em] text-[#111111]">ITR AL NOOR</span>
+                <span class="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#9A7B38] font-semibold -mt-1">Pure Attar & Oud</span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden lg:flex items-center space-x-8 text-sm uppercase tracking-widest font-medium">
+                <a href="#home" class="text-[#C5A059] transition-colors">Home</a>
+                <a href="#collection" class="text-[#1A1A1A] hover:text-[#C5A059] transition-colors">Collection</a>
+                <a href="#categories" class="text-[#1A1A1A] hover:text-[#C5A059] transition-colors">Categories</a>
+                <a href="#about" class="text-[#1A1A1A] hover:text-[#C5A059] transition-colors">Our Heritage</a>
+                <a href="#wholesale" class="text-[#1A1A1A] hover:text-[#C5A059] transition-colors">Wholesale</a>
+                <a href="#gallery" class="text-[#1A1A1A] hover:text-[#C5A059] transition-colors">Instagram</a>
+                <a href="#contact" class="text-[#1A1A1A] hover:text-[#C5A059] transition-colors">Contact</a>
+            </nav>
+
+            <!-- Right Actions -->
+            <div class="flex items-center space-x-4">
+                <a href="https://wa.me/919999999999?text=Hello%20ITR%20AL%20NOOR,%20I%20would%20like%20to%20inquire%20about%20your%20attar%20collection." target="_blank" class="hidden sm:inline-flex items-center gap-2 bg-[#111111] hover:bg-[#C5A059] text-white text-xs uppercase tracking-wider font-semibold px-4 py-2.5 rounded-full transition-all duration-300 shadow-sm">
+                    <i class="fa-brands fa-whatsapp text-sm text-[#25D366] group-hover:text-white"></i>
+                    <span>Enquire WhatsApp</span>
+                </a>
+                <button id="cart-btn" class="relative p-2.5 text-[#111111] hover:text-[#C5A059] transition-colors" title="Inquiry List">
+                    <i class="fa-solid fa-bag-shopping text-xl"></i>
+                    <span id="cart-badge" class="absolute top-1 right-1 bg-[#C5A059] text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#FDFBF7] border-b border-[#E6D5B8] px-6 py-6 space-y-4 shadow-xl">
+            <a href="#home" class="block text-sm uppercase tracking-widest font-semibold text-[#C5A059] py-1 mobile-link">Home</a>
+            <a href="#collection" class="block text-sm uppercase tracking-widest font-semibold text-[#1A1A1A] hover:text-[#C5A059] py-1 mobile-link">Collection</a>
+            <a href="#categories" class="block text-sm uppercase tracking-widest font-semibold text-[#1A1A1A] hover:text-[#C5A059] py-1 mobile-link">Categories</a>
+            <a href="#about" class="block text-sm uppercase tracking-widest font-semibold text-[#1A1A1A] hover:text-[#C5A059] py-1 mobile-link">Our Heritage</a>
+            <a href="#wholesale" class="block text-sm uppercase tracking-widest font-semibold text-[#1A1A1A] hover:text-[#C5A059] py-1 mobile-link">Wholesale</a>
+            <a href="#gallery" class="block text-sm uppercase tracking-widest font-semibold text-[#1A1A1A] hover:text-[#C5A059] py-1 mobile-link">Instagram</a>
+            <a href="#contact" class="block text-sm uppercase tracking-widest font-semibold text-[#1A1A1A] hover:text-[#C5A059] py-1 mobile-link">Contact</a>
+            <div class="pt-4 border-t border-[#E6D5B8]">
+                <a href="https://wa.me/919999999999?text=Hello%20ITR%20AL%20NOOR,%20I%20would%20like%20to%20inquire%20about%20your%20attar%20collection." target="_blank" class="w-full flex items-center justify-center gap-2 bg-[#25D366] text-white text-xs uppercase tracking-wider font-semibold py-3 rounded-full shadow-md">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Chat on WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-[85vh] lg:min-h-[90vh] flex items-center bg-[#111111] text-white overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=2000&q=85" alt="Luxury Perfume Bottles" class="w-full h-full object-cover object-center opacity-40 scale-105 animate-pulse duration-1000">
+            <div class="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#C5A059]/20 border border-[#C5A059]/40 text-[#E6D5B8] text-xs uppercase tracking-[0.25em] mb-6">
+                    <i class="fa-solid fa-crown text-[#C5A059]"></i>
+                    <span>Royal Heritage Fragrances</span>
+                </div>
+                <h1 class="font-serif-luxury text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1] mb-6 text-[#FDFBF7]">
+                    Essence of <span class="italic text-[#C5A059]">Purity</span> &amp; Elegance
+                </h1>
+                <p class="text-gray-300 text-base sm:text-lg font-light tracking-wide leading-relaxed mb-8 max-w-xl">
+                    Discover exquisite handcrafted non-alcoholic attars, rare Arabian oud, and long-lasting concentrated perfume oils. Crafted for connoisseurs of timeless luxury.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                    <a href="#collection" class="inline-flex items-center justify-center gap-3 bg-[#C5A059] hover:bg-[#b08d46] text-[#111111] font-semibold text-xs uppercase tracking-[0.2em] px-8 py-4 rounded-full transition-all duration-300 shadow-lg">
+                        <span>Explore Collection</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="https://wa.me/919999999999?text=Hello%20ITR%20AL%20NOOR,%20Please%20send%20me%20your%20latest%20catalog%20and%20wholesale%20details." target="_blank" class="inline-flex items-center justify-center gap-3 bg-transparent hover:bg-white/10 text-white border border-white/30 hover:border-white font-semibold text-xs uppercase tracking-[0.2em] px-8 py-4 rounded-full transition-all duration-300">
+                        <i class="fa-brands fa-whatsapp text-green-400 text-lg"></i>
+                        <span>Retail &amp; Wholesale</span>
+                    </a>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-3 gap-6 mt-16 pt-8 border-t border-white/10">
+                    <div>
+                        <div class="font-serif-luxury text-2xl sm:text-3xl font-bold text-[#C5A059]">100%</div>
+                        <div class="text-[11px] uppercase tracking-wider text-gray-400 mt-1">Alcohol-Free</div>
+                    </div>
+                    <div>
+                        <div class="font-serif-luxury text-2xl sm:text-3xl font-bold text-[#C5A059]">24+ Hrs</div>
+                        <div class="text-[11px] uppercase tracking-wider text-gray-400 mt-1">Long Lasting</div>
+                    </div>
+                    <div>
+                        <div class="font-serif-luxury text-2xl sm:text-3xl font-bold text-[#C5A059]">Jammu</div>
+                        <div class="text-[11px] uppercase tracking-wider text-gray-400 mt-1">Crafted With Love</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand USP Bar -->
+    <div class="bg-[#F4F0EA] border-y border-[#E6D5B8]/60 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-6 text-center md:text-left">
+            <div class="flex items-center justify-center md:justify-start gap-4 p-4">
+                <div class="w-12 h-12 rounded-full bg-[#C5A059]/15 flex items-center justify-center text-[#C5A059] flex-shrink-0">
+                    <i class="fa-solid fa-droplet text-xl"></i>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-sm uppercase tracking-wider text-[#111111]">Pure Attars &amp; Oils</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Zero alcohol content, gentle on skin</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-center md:justify-start gap-4 p-4">
+                <div class="w-12 h-12 rounded-full bg-[#C5A059]/15 flex items-center justify-center text-[#C5A059] flex-shrink-0">
+                    <i class="fa-solid fa-gem text-xl"></i>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-sm uppercase tracking-wider text-[#111111]">Authentic Arabian Oud</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Sourced from the finest agarwood</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-center md:justify-start gap-4 p-4">
+                <div class="w-12 h-12 rounded-full bg-[#C5A059]/15 flex items-center justify-center text-[#C5A059] flex-shrink-0">
+                    <i class="fa-solid fa-truck-fast text-xl"></i>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-sm uppercase tracking-wider text-[#111111]">Pan-India Shipping</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Safe delivery to your doorstep</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-center md:justify-start gap-4 p-4">
+                <div class="w-12 h-12 rounded-full bg-[#C5A059]/15 flex items-center justify-center text-[#C5A059] flex-shrink-0">
+                    <i class="fa-solid fa-handshake text-xl"></i>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-sm uppercase tracking-wider text-[#111111]">Retail &amp; Wholesale</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Special rates for bulk buyers &amp; resellers</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Categories Section -->
+    <section id="categories" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-xs uppercase tracking-[0.3em] text-[#C5A059] font-semibold">Explore Categories</span>
+            <h2 class="font-serif-luxury text-4xl sm:text-5xl font-bold text-[#111111] mt-3 mb-4">Curated Fragrance Families</h2>
+            <p class="text-gray-600 text-sm sm:text-base">Find your signature scent from our exclusive selection of oriental notes.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Category 1 -->
+            <div onclick="filterCategory('attars')" class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer shadow-md category-card">
+                <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=85" alt="Royal Attars" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-300 group-hover:from-black/90"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-6 text-white text-center">
+                    <span class="text-[10px] uppercase tracking-[0.3em] text-[#C5A059] font-semibold">Traditional</span>
+                    <h3 class="font-serif-luxury text-2xl font-bold mt-1 mb-2">Royal Attars</h3>
+                    <span class="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-[#E6D5B8] group-hover:translate-x-1 transition-transform">
+                        <span>Explore</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Category 2 -->
+            <div onclick="filterCategory('oud')" class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer shadow-md category-card">
+                <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80" alt="Arabian Oud" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-300 group-hover:from-black/90"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-6 text-white text-center">
+                    <span class="text-[10px] uppercase tracking-[0.3em] text-[#C5A059] font-semibold">Precious Wood</span>
+                    <h3 class="font-serif-luxury text-2xl font-bold mt-1 mb-2">Arabian Oud</h3>
+                    <span class="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-[#E6D5B8] group-hover:translate-x-1 transition-transform">
+                        <span>Explore</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Category 3 -->
+            <div onclick="filterCategory('oils')" class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer shadow-md category-card">
+                <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=85" alt="Perfume Oils" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-300 group-hover:from-black/90"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-6 text-white text-center">
+                    <span class="text-[10px] uppercase tracking-[0.3em] text-[#C5A059] font-semibold">Concentrated</span>
+                    <h3 class="font-serif-luxury text-2xl font-bold mt-1 mb-2">Perfume Oils</h3>
+                    <span class="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-[#E6D5B8] group-hover:translate-x-1 transition-transform">
+                        <span>Explore</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Category 4 -->
+            <div onclick="filterCategory('gifts')" class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer shadow-md category-card">
+                <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=800&q=85" alt="Perfume Gift Sets" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-300 group-hover:from-black/90"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-6 text-white text-center">
+                    <span class="text-[10px] uppercase tracking-[0.3em] text-[#C5A059] font-semibold">Exclusive</span>
+                    <h3 class="font-serif-luxury text-2xl font-bold mt-1 mb-2">Gift Sets</h3>
+                    <span class="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-[#E6D5B8] group-hover:translate-x-1 transition-transform">
+                        <span>Explore</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Collection Section -->
+    <section id="collection" class="py-20 bg-[#F4F0EA]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.3em] text-[#C5A059] font-semibold">Handcrafted Masterpieces</span>
+                    <h2 class="font-serif-luxury text-4xl sm:text-5xl font-bold text-[#111111] mt-2">Featured Collection</h2>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap gap-2 mt-6 md:mt-0">
+                    <button onclick="filterProducts('all')" id="btn-all" class="filter-tab px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-[#111111] text-white transition-all shadow-sm">All</button>
+                    <button onclick="filterProducts('attars')" id="btn-attars" class="filter-tab px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-white text-[#111111] hover:bg-[#C5A059] hover:text-white transition-all shadow-sm">Attars</button>
+                    <button onclick="filterProducts('oud')" id="btn-oud" class="filter-tab px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-white text-[#111111] hover:bg-[#C5A059] hover:text-white transition-all shadow-sm">Oud</button>
+                    <button onclick="filterProducts('oils')" id="btn-oils" class="filter-tab px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-white text-[#111111] hover:bg-[#C5A059] hover:text-white transition-all shadow-sm">Perfume Oils</button>
+                    <button onclick="filterProducts('gifts')" id="btn-gifts" class="filter-tab px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-white text-[#111111] hover:bg-[#C5A059] hover:text-white transition-all shadow-sm">Gift Sets</button>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Products will be injected by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story / Heritage Section -->
+    <section id="about" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 relative">
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1616949755610-8c9bbc08f138?auto=format&fit=crop&w=1000&q=80" alt="Attar Craftsmanship" class="w-full h-[500px] object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6 text-white">
+                        <span class="text-xs uppercase tracking-[0.25em] text-[#C5A059] font-semibold">Authentic Tradition</span>
+                        <h4 class="font-serif-luxury text-2xl font-bold mt-1">Rooted in Jammu • Crafted for Royalty</h4>
+                    </div>
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-[#111111] text-[#E6D5B8] p-6 rounded-2xl shadow-xl hidden sm:block max-w-xs border border-[#C5A059]/40">
+                    <div class="font-serif-luxury text-3xl font-bold text-[#C5A059] mb-1">100% Pure</div>
+                    <p class="text-xs text-gray-300">Natural botanical extracts and precious wood oils blended to perfection.</p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-6 lg:pl-8">
+                <span class="text-xs uppercase tracking-[0.3em] text-[#C5A059] font-semibold">The ITR AL NOOR Story</span>
+                <h2 class="font-serif-luxury text-4xl sm:text-5xl font-bold text-[#111111] mt-3 mb-6">A Legacy of Fine Oriental Fragrances</h2>
+                <p class="text-gray-700 text-base leading-relaxed mb-6">
+                    Welcome to <strong>ITR AL NOOR</strong>, your premier destination for high-end non-alcoholic attars, Arabian oud, and concentrated perfume oils. Based in the serene landscapes of Jammu, we curate and craft scents that transport you to ancient palaces and royal durbars.
+                </p>
+                <p class="text-gray-700 text-base leading-relaxed mb-8">
+                    Every drop is meticulously blended using traditional distillation methods ensuring supreme longevity, richness, and depth. Whether you seek everyday elegance or signature luxury for special occasions, our catalog caters to discerning fragrance lovers and wholesale partners alike.
+                </p>
+
+                <div class="grid grid-cols-2 gap-6 mb-8">
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded-full bg-[#C5A059]/20 flex items-center justify-center text-[#C5A059] flex-shrink-0 mt-1">
+                            <i class="fa-solid fa-check text-xs"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-sm text-[#111111]">Zero Alcohol</h5>
+                            <p class="text-xs text-gray-600">Pure oil formulation safe for all skin types.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded-full bg-[#C5A059]/20 flex items-center justify-center text-[#C5A059] flex-shrink-0 mt-1">
+                            <i class="fa-solid fa-check text-xs"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-sm text-[#111111]">Wholesale Available</h5>
+                            <p class="text-xs text-gray-600">Direct supply for retailers and boutique owners.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/919999999999?text=Hello%20ITR%20AL%20NOOR,%20I%20would%20like%20to%20know%20more%20about%20your%20brand." target="_blank" class="inline-flex items-center gap-3 bg-[#111111] hover:bg-[#C5A059] text-white font-semibold text-xs uppercase tracking-[0.2em] px-8 py-4 rounded-full transition-all duration-300">
+                    <span>Connect With Us</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wholesale Section Banner -->
+    <section id="wholesale" class="py-20 bg-[#111111] text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-15">
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1600&q=80" alt="Background texture" class="w-full h-full object-cover">
+        </div>
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
+            <span class="text-xs uppercase tracking-[0.3em] text-[#C5A059] font-semibold">Retail &amp; Bulk Partnership</span>
+            <h2 class="font-serif-luxury text-4xl sm:text-6xl font-bold mt-3 mb-6">Are You a Perfume Reseller or Store Owner?</h2>
+            <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 font-light">
+                We offer competitive wholesale pricing on all our premium attars, oud collections, and gift boxes. Partner with ITR AL NOOR and delight your customers with authentic oriental luxury.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://wa.me/919999999999?text=Hello%20ITR%20AL%20NOOR,%20I%20am%20interested%20in%20Wholesale%20catalogs%20and%20pricing." target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold text-xs uppercase tracking-[0.2em] px-8 py-4 rounded-full transition-all duration-300 shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Get Wholesale Catalog via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Gallery Section -->
+    <section id="gallery" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-xs uppercase tracking-[0.3em] text-[#C5A059] font-semibold">@itr_al_noor_</span>
+            <h2 class="font-serif-luxury text-4xl sm:text-5xl font-bold text-[#111111] mt-3 mb-4">Follow Our Instagram Journey</h2>
+            <p class="text-gray-600 text-sm sm:text-base">Join our community of 65+ fragrance lovers. DM us on Instagram or WhatsApp for orders.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <a href="https://www.instagram.com/itr_al_noor_/" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square shadow-md">
+                <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=600&q=80" alt="Instagram Post 1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white">
+                    <i class="fa-brands fa-instagram text-3xl"></i>
+                </div>
+            </a>
+            <a href="https://www.instagram.com/itr_al_noor_/" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square shadow-md">
+                <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=600&q=80" alt="Instagram Post 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white">
+                    <i class="fa-brands fa-instagram text-3xl"></i>
+                </div>
+            </a>
+            <a href="https://www.instagram.com/itr_al_noor_/" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square shadow-md">
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80" alt="Instagram Post 3" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white">
+                    <i class="fa-brands fa-instagram text-3xl"></i>
+                </div>
+            </a>
+            <a href="https://www.instagram.com/itr_al_noor_/" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square shadow-md">
+                <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=600&q=80" alt="Instagram Post 4" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white">
+                    <i class="fa-brands fa-instagram text-3xl"></i>
+                </div>
+            </a>
+        </div>
+
+        <div class="text-center mt-10">
+            <a href="https://www.instagram.com/itr_al_noor_/" target="_blank" class="inline-flex items-center gap-3 bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 text-white font-semibold text-xs uppercase tracking-[0.2em] px-8 py-3.5 rounded-full shadow-md hover:opacity-90 transition-opacity">
+                <i class="fa-brands fa-instagram text-lg"></i>
+                <span>Visit @itr_al_noor_ on Instagram</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-[#F4F0EA]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-[0.3em] text-[#C5A059] font-semibold">Client Testimonials</span>
+                <h2 class="font-serif-luxury text-4xl sm:text-5xl font-bold text-[#111111] mt-3 mb-4">Loved by Fragrance Connoisseurs</h2>
+                <p class="text-gray-600 text-sm sm:text-base">Read what our retail and wholesale customers have to say about ITR AL NOOR.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-[#E6D5B8]/40 relative">
+                    <div class="flex text-[#C5A059] mb-4 text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 text-sm leading-relaxed mb-6 italic">
+                        "The Noor Al Oud is simply divine! It stays on my clothes for over 24 hours. Ordering via WhatsApp was seamless and delivery to Delhi was super fast."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-[#111111] text-[#C5A059] font-serif-luxury font-bold flex items-center justify-center text-lg">A</div>
+                        <div>
+                            <h5 class="font-semibold text-sm text-[#111111]">Aatif Khan</h5>
+                            <span class="text-xs text-gray-500">Verified Buyer, Delhi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-[#E6D5B8]/40 relative">
+                    <div class="flex text-[#C5A059] mb-4 text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 text-sm leading-relaxed mb-6 italic">
+                        "We run a boutique cosmetics shop and source our attar inventory from ITR AL NOOR. Their wholesale pricing and product quality are unmatched in Jammu and beyond."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-[#111111] text-[#C5A059] font-serif-luxury font-bold flex items-center justify-center text-lg">R</div>
+                        <div>
+                            <h5 class="font-semibold text-sm text-[#111111]">Rohan Sharma</h5>
+                            <span class="text-xs text-gray-500">Wholesale Partner, Jammu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-[#E6D5B8]/40 relative">
+                    <div class="flex text-[#C5A059] mb-4 text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 text-sm leading-relaxed mb-6 italic">
+                        "Amber Gold Attar is my absolute favorite now. The warm spicy notes get so many compliments wherever I go. Highly recommend ITR AL NOOR!"
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-[#111111] text-[#C5A059] font-serif-luxury font-bold flex items-center justify-center text-lg">S</div>
+                        <div>
+                            <h5 class="font-semibold text-sm text-[#111111]">Sameer Ahmed</h5>
+                            <span class="text-xs text-gray-500">Verified Buyer, Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-5">
+                <span class="text-xs uppercase tracking-[0.3em] text-[#C5A059] font-semibold">Get In Touch</span>
+                <h2 class="font-serif-luxury text-4xl sm:text-5xl font-bold text-[#111111] mt-3 mb-6">We'd Love to Hear From You</h2>
+                <p class="text-gray-600 text-sm sm:text-base leading-relaxed mb-8">
+                    Have questions about our attars, need assistance with a retail order, or want to discuss wholesale partnership? Reach out to us directly.
+                </p>
+
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full bg-[#C5A059]/15 flex items-center justify-center text-[#C5A059] flex-shrink-0">
+                            <i class="fa-solid fa-location-dot text-lg"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-sm text-[#111111] uppercase tracking-wider">Location</h5>
+                            <p class="text-xs text-gray-600 mt-1">Jammu, Jammu and Kashmir, India</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full bg-[#C5A059]/15 flex items-center justify-center text-[#C5A059] flex-shrink-0">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-sm text-[#111111] uppercase tracking-wider">WhatsApp Orders</h5>
+                            <p class="text-xs text-gray-600 mt-1">+91 99999 99999 (Retail &amp; Wholesale)</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full bg-[#C5A059]/15 flex items-center justify-center text-[#C5A059] flex-shrink-0">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-sm text-[#111111] uppercase tracking-wider">Instagram DM</h5>
+                            <p class="text-xs text-gray-600 mt-1">@itr_al_noor_</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-[#F4F0EA] p-8 sm:p-10 rounded-3xl border border-[#E6D5B8]">
+                <h3 class="font-serif-luxury text-2xl font-bold text-[#111111] mb-6">Send an Inquiry Message</h3>
+                <form id="inquiry-form" onsubmit="submitInquiry(event)" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider font-semibold text-gray-700 mb-2">Your Name</label>
+                            <input type="text" id="inquiry-name" required class="w-full bg-white border border-[#E6D5B8] rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#C5A059]" placeholder="Enter your name">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider font-semibold text-gray-700 mb-2">Phone / WhatsApp</label>
+                            <input type="tel" id="inquiry-phone" required class="w-full bg-white border border-[#E6D5B8] rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#C5A059]" placeholder="Enter phone number">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-gray-700 mb-2">Inquiry Type</label>
+                        <select id="inquiry-type" class="w-full bg-white border border-[#E6D5B8] rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#C5A059]">
+                            <option value="Retail Order">Retail Order</option>
+                            <option value="Wholesale & Bulk Inquiry">Wholesale &amp; Bulk Inquiry</option>
+                            <option value="Product Recommendation">Product Recommendation</option>
+                            <option value="General Question">General Question</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-gray-700 mb-2">Message / Requirements</label>
+                        <textarea id="inquiry-msg" rows="4" required class="w-full bg-white border border-[#E6D5B8] rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#C5A059]" placeholder="Tell us which attars or ouds you are interested in..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-[#111111] hover:bg-[#C5A059] text-white font-semibold text-xs uppercase tracking-[0.2em] py-4 rounded-xl transition-all duration-300 shadow-md flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-green-400 text-lg"></i>
+                        <span>Send Inquiry via WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#111111] text-gray-400 pt-16 pb-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div class="md:col-span-1">
+                <span class="font-serif-luxury text-2xl font-bold tracking-[0.2em] text-white">ITR AL NOOR</span>
+                <span class="block text-[10px] tracking-[0.3em] uppercase text-[#C5A059] font-semibold mt-1">Pure Attar &amp; Oud</span>
+                <p class="text-xs text-gray-400 mt-4 leading-relaxed">
+                    Exquisite non-alcoholic attars and Arabian ouds crafted for timeless elegance. Retail &amp; Wholesale orders available across India.
+                </p>
+                <div class="flex items-center space-x-4 mt-6">
+                    <a href="https://www.instagram.com/itr_al_noor_/" target="_blank" class="w-10 h-10 rounded-full bg-white/5 hover:bg-[#C5A059] text-white flex items-center justify-center transition-colors">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/919999999999" target="_blank" class="w-10 h-10 rounded-full bg-white/5 hover:bg-[#25D366] text-white flex items-center justify-center transition-colors">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white text-xs uppercase tracking-[0.2em] font-semibold mb-4">Quick Links</h4>
+                <ul class="space-y-2.5 text-xs">
+                    <li><a href="#home" class="hover:text-[#C5A059] transition-colors">Home</a></li>
+                    <li><a href="#collection" class="hover:text-[#C5A059] transition-colors">Featured Collection</a></li>
+                    <li><a href="#categories" class="hover:text-[#C5A059] transition-colors">Categories</a></li>
+                    <li><a href="#about" class="hover:text-[#C5A059] transition-colors">Our Heritage</a></li>
+                    <li><a href="#wholesale" class="hover:text-[#C5A059] transition-colors">Wholesale Program</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white text-xs uppercase tracking-[0.2em] font-semibold mb-4">Fragrance Categories</h4>
+                <ul class="space-y-2.5 text-xs">
+                    <li><a href="#collection" onclick="filterCategory('attars')" class="hover:text-[#C5A059] transition-colors">Royal Attars</a></li>
+                    <li><a href="#collection" onclick="filterCategory('oud')" class="hover:text-[#C5A059] transition-colors">Arabian Oud</a></li>
+                    <li><a href="#collection" onclick="filterCategory('oils')" class="hover:text-[#C5A059] transition-colors">Perfume Oils</a></li>
+                    <li><a href="#collection" onclick="filterCategory('gifts')" class="hover:text-[#C5A059] transition-colors">Gift Sets</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white text-xs uppercase tracking-[0.2em] font-semibold mb-4">Visit &amp; Contact</h4>
+                <ul class="space-y-2.5 text-xs">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-[#C5A059]"></i> Jammu, J&amp;K, India</li>
+                    <li class="flex items-center gap-2"><i class="fa-brands fa-whatsapp text-[#25D366]"></i> +91 99999 99999</li>
+                    <li class="flex items-center gap-2"><i class="fa-brands fa-instagram text-pink-400"></i> @itr_al_noor_</li>
+                    <li class="mt-4"><span class="inline-block bg-[#C5A059]/20 text-[#E6D5B8] text-[10px] px-3 py-1 rounded-full uppercase tracking-wider">Retail &amp; Wholesale Available</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500">
+            <p>&copy; 2026 ITR AL NOOR. All rights reserved. Website Concept by Claude.</p>
+            <p class="mt-2 sm:mt-0">Instagram Reference: <a href="https://www.instagram.com/itr_al_noor_/" target="_blank" class="text-[#C5A059] hover:underline">@itr_al_noor_</a></p>
+        </div>
+    </footer>
+
+    <!-- Product Quick View Modal -->
+    <div id="quick-view-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm hidden p-4">
+        <div id="modal-content" class="bg-[#FDFBF7] w-full max-w-3xl rounded-3xl overflow-hidden shadow-2xl relative transform transition-all scale-95 opacity-0 duration-300">
+            <button onclick="closeQuickView()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/80 hover:bg-[#111111] hover:text-white flex items-center justify-center text-[#111111] transition-colors shadow-md">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div id="modal-body" class="grid grid-cols-1 md:grid-cols-2">
+                <!-- Injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart / Inquiry Drawer -->
+    <div id="cart-drawer" class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-[#FDFBF7] shadow-2xl border-l border-[#E6D5B8] transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-6 border-b border-[#E6D5B8] flex items-center justify-between bg-[#111111] text-white">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-bag-shopping text-[#C5A059]"></i>
+                <h3 class="font-serif-luxury text-xl font-bold">Your Inquiry List</h3>
+            </div>
+            <button onclick="toggleCartDrawer()" class="text-gray-400 hover:text-white p-2">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- Cart items injected here -->
+        </div>
+
+        <div class="p-6 border-t border-[#E6D5B8] bg-[#F4F0EA]">
+            <div class="flex items-center justify-between mb-4">
+                <span class="text-xs uppercase tracking-wider font-semibold text-gray-700">Total Estimated Items:</span>
+                <span id="cart-total-count" class="font-serif-luxury text-xl font-bold text-[#111111]">0</span>
+            </div>
+            <button onclick="sendCartToWhatsApp()" class="w-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold text-xs uppercase tracking-[0.2em] py-4 rounded-xl transition-all shadow-md flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Enquire All via WhatsApp</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript Data & Functionality -->
+    <script>
+        // Product Database
+        const products = [
+            {
+                id: 1,
+                name: "Noor Al Oud",
+                category: "oud",
+                price: "₹2,499",
+                rawPrice: 2499,
+                size: "12ml / Concentrated Oil",
+                image: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=80",
+                badge: "Bestseller",
+                description: "Our signature Arabian oud with deep smoky woods, rich amber, and subtle floral nuances. Exceptional 24+ hour longevity.",
+                notes: {
+                    top: "Bergamot, Saffron",
+                    heart: "Pure Cambodian Oud, Rose",
+                    base: "Amber, Musk, Sandalwood"
+                }
+            },
+            {
+                id: 2,
+                name: "Royal Musk Elixir",
+                category: "attars",
+                price: "₹1,899",
+                rawPrice: 1899,
+                size: "12ml / Concentrated Oil",
+                image: "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+                badge: "Popular",
+                description: "A pristine white musk attar with velvety smooth softness. Gentle, clean, and captivating for daily wear.",
+                notes: {
+                    top: "White Floral, Lily",
+                    heart: "Clean Musk, Jasmine",
+                    base: "Soft Amber, Cedar"
+                }
+            },
+            {
+                id: 3,
+                name: "Amber Gold Attar",
+                category: "attars",
+                price: "₹2,199",
+                rawPrice: 2199,
+                size: "12ml / Concentrated Oil",
+                image: "https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=85",
+                badge: "New",
+                description: "Warm golden amber infused with oriental spices and balsamic resin. Luxurious and deeply comforting.",
+                notes: {
+                    top: "Cinnamon, Nutmeg",
+                    heart: "Golden Amber, Resin",
+                    base: "Vanilla, Patchouli, Oud"
+                }
+            },
+            {
+                id: 4,
+                name: "Oud Wood Majestic",
+                category: "oud",
+                price: "₹3,499",
+                rawPrice: 3499,
+                size: "15ml / Premium Crystal Bottle",
+                image: "https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=80",
+                badge: "Royal Reserve",
+                description: "Intense dark agarwood aged to perfection. For true connoisseurs who appreciate bold and majestic character.",
+                notes: {
+                    top: "Rosewood, Cardamom",
+                    heart: "Agarwood (Oud), Vetiver",
+                    base: "Tonka Bean, Amber, Leather"
+                }
+            },
+            {
+                id: 5,
+                name: "Rose Taif Concentrated Oil",
+                category: "oils",
+                price: "₹2,799",
+                rawPrice: 2799,
+                size: "12ml / Pure Oil",
+                image: "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=800&q=80",
+                badge: "Exclusive",
+                description: "Exquisite pure Taif rose essence captured in a rich oil base. Elegant, romantic, and deeply floral.",
+                notes: {
+                    top: "Fresh Damask Rose",
+                    heart: "Taif Rose Petals, Geranium",
+                    base: "Light Musk, Woody Notes"
+                }
+            },
+            {
+                id: 6,
+                name: "Sandalwood Royal Reserve",
+                category: "oils",
+                price: "₹2,999",
+                rawPrice: 2999,
+                size: "12ml / Concentrated Oil",
+                image: "https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=800&q=80",
+                badge: "Classic",
+                description: "Creamy, smooth Mysore-style sandalwood oil. Soothing and timelessly sophisticated.",
+                notes: {
+                    top: "Green Leaves, Saffron",
+                    heart: "Creamy Sandalwood",
+                    base: "Cedarwood, Soft Amber"
+                }
+            },
+            {
+                id: 7,
+                name: "Jannat-ul-Firdous",
+                category: "attars",
+                price: "₹1,299",
+                rawPrice: 1299,
+                size: "12ml / Concentrated Oil",
+                image: "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80",
+                badge: "Best Value",
+                description: "Classic lush botanical attar with refreshing herbal and aquatic notes. Highly energizing and revitalizing.",
+                notes: {
+                    top: "Fresh Grass, Citrus",
+                    heart: "Herbal Notes, Lotus",
+                    base: "Moss, Woody Notes"
+                }
+            },
+            {
+                id: 8,
+                name: "ITR AL NOOR Gift Set Box",
+                category: "gifts",
+                price: "₹4,999",
+                rawPrice: 4999,
+                size: "Set of 3 Luxury Attars",
+                image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80",
+                badge: "Gift Box",
+                description: "A magnificent presentation box containing three of our finest attars (Noor Al Oud, Amber Gold, and Royal Musk). Perfect for gifting.",
+                notes: {
+                    top: "Assorted Oriental Notes",
+                    heart: "Oud, Rose & Amber",
+                    base: "Precious Woods & Musk"
+                }
+            }
+        ];
+
+        let inquiryCart = [];
+
+        // Render Products
+        function renderProducts(filter = 'all') {
+            const grid = document.getElementById('product-grid');
+            grid.innerHTML = '';
+
+            const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+
+            filtered.forEach(product => {
+                const card = document.createElement('div');
+                card.className = 'product-card bg-white rounded-3xl overflow-hidden shadow-sm border border-[#E6D5B8]/60 flex flex-col';
+                card.innerHTML = `
+                    <div class="relative h-72 overflow-hidden bg-[#F4F0EA] cursor-pointer" onclick="openQuickView(${product.id})">
+                        <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                        ${product.badge ? `<span class="absolute top-4 left-4 bg-[#111111] text-[#C5A059] text-[10px] uppercase tracking-widest px-3 py-1 rounded-full font-semibold shadow-md">${product.badge}</span>` : ''}
+                        <button onclick="event.stopPropagation(); openQuickView(${product.id})" class="absolute bottom-4 right-4 bg-white/90 hover:bg-[#111111] hover:text-white text-[#111111] w-10 h-10 rounded-full flex items-center justify-center transition-colors shadow-md">
+                            <i class="fa-solid fa-eye text-sm"></i>
+                        </button>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-[0.25em] text-[#C5A059] font-semibold">${product.size}</span>
+                            <h3 onclick="openQuickView(${product.id})" class="font-serif-luxury text-xl font-bold text-[#111111] mt-1 mb-2 cursor-pointer hover:text-[#C5A059] transition-colors">${product.name}</h3>
+                            <p class="text-xs text-gray-600 line-clamp-2 mb-4">${product.description}</p>
+                        </div>
+                        <div class="pt-4 border-t border-[#E6D5B8]/40 flex items-center justify-between">
+                            <span class="font-serif-luxury text-xl font-bold text-[#111111]">${product.price}</span>
+                            <div class="flex items-center gap-2">
+                                <button onclick="addToCart(${product.id})" class="bg-[#111111] hover:bg-[#C5A059] text-white px-4 py-2 rounded-xl text-xs uppercase tracking-wider font-semibold transition-all shadow-sm">
+                                    <i class="fa-solid fa-bag-shopping mr-1"></i> Add
+                                </button>
+                                <a href="https://wa.me/919999999999?text=Hello%20ITR%20AL%20NOOR,%20I%20am%20interested%20in%20purchasing%20${encodeURIComponent(product.name)}%20(${product.price})." target="_blank" class="bg-[#25D366] hover:bg-[#20ba5a] text-white p-2.5 rounded-xl transition-all shadow-sm" title="Order via WhatsApp">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Filter category tabs
+        function filterProducts(category) {
+            document.querySelectorAll('.filter-tab').forEach(btn => {
+                btn.classList.remove('bg-[#111111]', 'text-white');
+                btn.classList.add('bg-white', 'text-[#111111]');
+            });
+            const activeBtn = document.getElementById(`btn-${category}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-white', 'text-[#111111]');
+                activeBtn.classList.add('bg-[#111111]', 'text-white');
+            }
+            renderProducts(category);
+        }
+
+        function filterCategory(category) {
+            filterProducts(category);
+            const section = document.getElementById('collection');
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Quick View Modal
+        function openQuickView(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+
+            const modalBody = document.getElementById('modal-body');
+            modalBody.innerHTML = `
+                <div class="h-80 md:h-auto bg-[#F4F0EA]">
+                    <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8 flex flex-col justify-between">
+                    <div>
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-[#C5A059] font-semibold">${product.size}</span>
+                        <h2 class="font-serif-luxury text-3xl font-bold text-[#111111] mt-1 mb-3">${product.name}</h2>
+                        <div class="font-serif-luxury text-2xl font-bold text-[#C5A059] mb-4">${product.price}</div>
+                        <p class="text-xs text-gray-700 leading-relaxed mb-6">${product.description}</p>
+
+                        <div class="bg-[#F4F0EA] p-4 rounded-2xl mb-6 space-y-1.5 text-xs">
+                            <div class="font-semibold text-[#111111] uppercase tracking-wider mb-2">Fragrance Notes:</div>
+                            <div><span class="font-semibold text-gray-800">Top:</span> ${product.notes.top}</div>
+                            <div><span class="font-semibold text-gray-800">Heart:</span> ${product.notes.heart}</div>
+                            <div><span class="font-semibold text-gray-800">Base:</span> ${product.notes.base}</div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <button onclick="addToCart(${product.id}); closeQuickView();" class="flex-1 bg-[#111111] hover:bg-[#C5A059] text-white py-3.5 rounded-xl text-xs uppercase tracking-wider font-semibold transition-all shadow-md">
+                            Add to Inquiry List
+                        </button>
+                        <a href="https://wa.me/919999999999?text=Hello%20ITR%20AL%20NOOR,%20I%20would%20like%20to%20order%20${encodeURIComponent(product.name)}%20(${product.price})." target="_blank" class="flex-1 bg-[#25D366] hover:bg-[#20ba5a] text-white py-3.5 rounded-xl text-xs uppercase tracking-wider font-semibold transition-all shadow-md flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Buy via WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            `;
+
+            const modal = document.getElementById('quick-view-modal');
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                const content = document.getElementById('modal-content');
+                content.classList.remove('scale-95', 'opacity-0');
+                content.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById('quick-view-modal');
+            const content = document.getElementById('modal-content');
+            content.classList.remove('scale-100', 'opacity-100');
+            content.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // Cart / Inquiry Drawer logic
+        function addToCart(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+
+            const existing = inquiryCart.find(item => item.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                inquiryCart.push({ ...product, qty: 1 });
+            }
+            updateCartUI();
+            toggleCartDrawer(true);
+        }
+
+        function updateCartUI() {
+            const badge = document.getElementById('cart-badge');
+            const container = document.getElementById('cart-items-container');
+            const totalCount = document.getElementById('cart-total-count');
+
+            const totalItems = inquiryCart.reduce((sum, item) => sum + item.qty, 0);
+            badge.textContent = totalItems;
+            totalCount.textContent = totalItems;
+
+            if (inquiryCart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-16 text-gray-500">
+                        <i class="fa-solid fa-bag-shopping text-4xl mb-3 text-gray-300"></i>
+                        <p class="text-sm">Your inquiry list is empty.</p>
+                        <p class="text-xs text-gray-400 mt-1">Browse our collection and add items to inquire.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = '';
+            inquiryCart.forEach((item, index) => {
+                const div = document.createElement('div');
+                div.className = 'flex items-center gap-4 bg-white p-4 rounded-2xl border border-[#E6D5B8] shadow-sm';
+                div.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}" class="w-16 h-16 object-cover rounded-xl">
+                    <div class="flex-1">
+                        <h4 class="font-serif-luxury font-bold text-sm text-[#111111]">${item.name}</h4>
+                        <div class="text-xs text-[#C5A059] font-semibold mt-0.5">${item.price}</div>
+                        <div class="flex items-center gap-2 mt-2">
+                            <button onclick="updateQty(${index}, -1)" class="w-6 h-6 rounded-full bg-[#F4F0EA] flex items-center justify-center text-xs font-bold hover:bg-[#C5A059] hover:text-white transition-colors">-</button>
+                            <span class="text-xs font-semibold">${item.qty}</span>
+                            <button onclick="updateQty(${index}, 1)" class="w-6 h-6 rounded-full bg-[#F4F0EA] flex items-center justify-center text-xs font-bold hover:bg-[#C5A059] hover:text-white transition-colors">+</button>
+                        </div>
+                    </div>
+                    <button onclick="removeItem(${index})" class="text-gray-400 hover:text-red-500 p-2">
+                        <i class="fa-solid fa-trash-can text-sm"></i>
+                    </button>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        function updateQty(index, change) {
+            inquiryCart[index].qty += change;
+            if (inquiryCart[index].qty <= 0) {
+                inquiryCart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        function removeItem(index) {
+            inquiryCart.splice(index, 1);
+            updateCartUI();
+        }
+
+        function toggleCartDrawer(open = false) {
+            const drawer = document.getElementById('cart-drawer');
+            if (open || drawer.classList.contains('translate-x-full')) {
+                drawer.classList.remove('translate-x-full');
+            } else {
+                drawer.classList.add('translate-x-full');
+            }
+        }
+
+        document.getElementById('cart-btn').addEventListener('click', () => toggleCartDrawer(true));
+
+        function sendCartToWhatsApp() {
+            if (inquiryCart.length === 0) {
+                alert('Please add items to your inquiry list first.');
+                return;
+            }
+
+            let msg = "Hello ITR AL NOOR, I would like to inquire about the following products:\n\n";
+            inquiryCart.forEach((item, i) => {
+                msg += `${i + 1}. *${item.name}* (${item.size}) - Qty: ${item.qty} - ${item.price}\n`;
+            });
+            msg += "\nPlease let me know the availability, payment, and shipping details.";
+
+            const url = `https://wa.me/919999999999?text=${encodeURIComponent(msg)}`;
+            window.open(url, '_blank');
+        }
+
+        // Contact Form Submission
+        function submitInquiry(e) {
+            e.preventDefault();
+            const name = document.getElementById('inquiry-name').value;
+            const phone = document.getElementById('inquiry-phone').value;
+            const type = document.getElementById('inquiry-type').value;
+            const message = document.getElementById('inquiry-msg').value;
+
+            const text = `Hello ITR AL NOOR,\n\n*New Inquiry Form Submission*\n- *Name:* ${name}\n- *Phone:* ${phone}\n- *Type:* ${type}\n- *Message:* ${message}`;
+            const url = `https://wa.me/919999999999?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank');
+        }
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Initialize products on load
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProducts('all');
+        });
+    </script>
+</body>
+</html>
